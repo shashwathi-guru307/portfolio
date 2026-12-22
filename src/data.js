@@ -1,79 +1,101 @@
 // Edit this file to update the whole site.
 export const profile = {
-  name: "Shashwathi",
-  title: "Software Developer",
-  lede: "I build AI, security and app projects, and I’m looking for a software role through 2027 placements.",
-  college: "3rd-year B.Tech Information Technology, Kamaraj College of Engineering and Technology",
-  // Optional: put a transparent PNG in the /public folder and set photo: "/me.png"
+  name: "Shashwathi B",
+  title: "Information Technology Student",
+  lede: "Learning Java and building responsive web applications and AI-powered projects.",
+  college: "B.Tech Information Technology, Kamaraj College of Engineering and Technology (2024–2028)",
   photo: "",
   about:
-    "I’m a third-year B.Tech Information Technology student at Kamaraj College of Engineering and Technology, Virudhunagar. I like turning ideas into working software, from voice assistants and RAG apps to mobile apps and security projects. I’m preparing for 2027 placements.",
+    "I’m a B.Tech Information Technology student at Kamaraj College of Engineering and Technology with practical exposure through internships and academic projects. I have an analytical approach, I adapt quickly, and I’m committed to continuous learning — I like turning real-world problems into working products.",
   aboutCards: [
-    { title: "Software development", text: "Web and mobile apps with React, Flutter, Android and Firebase." },
-    { title: "AI and security", text: "Voice assistants, RAG apps and a security operations project." },
+    { title: "Java & web development", text: "Learning Java and building responsive, user-centric web applications with HTML, CSS, JavaScript, React and PHP." },
+    { title: "AI technology", text: "Using AI tools and AI-powered features in my projects, from RAG question answering to placement preparation." },
   ],
-  ticker: ["AI", "Cybersecurity", "Software development", "Data structures and algorithms"],
+  ticker: ["Java", "AI Technology", "Web Development", "React", "Flutter", "Firebase"],
 };
 
-// Add "live" and "code" links when ready. Empty links are hidden.
+export const experience = [
+  { role: "Web Development Intern", place: "Alpharive Pvt Ltd, Madurai", when: "December 2025", text: "Built and improved responsive web pages, working with real project requirements and deadlines." },
+  { role: "AI and Python Intern", place: "RECCSAR Pvt Ltd, Madurai", when: "May – June 2026", text: "Worked on AI-based project tasks and learned how AI features are applied in real products." },
+];
+
 export const projects = [
   {
-    name: "JARVIS",
-    kind: "Desktop voice assistant",
-    text: "A local-first voice assistant written in Python. It runs on your own machine, so commands and audio stay with you.",
-    stack: ["Python"],
+    name: "Daily Prep PWA",
+    kind: "Placement preparation app",
+    text: "An installable PWA for TCS NQT and HCL preparation with an 84-day planner, daily scores, weekly progress charts, Google sign-in, private Firebase saving and offline use.",
+    stack: ["HTML", "PWA", "Firebase"],
     live: "",
-    code: "",
-  },
-  {
-    name: "CyberShield SOC",
-    kind: "Security operations project",
-    text: "A security operations centre project built by a team of three and documented in a full project report, supervised by Mrs. G. Nivetha.",
-    stack: ["Cybersecurity", "Team project"],
-    live: "",
-    code: "",
-  },
-  {
-    name: "Infosys Financial RAG",
-    kind: "AI question answering",
-    text: "Ask questions about Infosys quarterly financial reports and get answers drawn from the reports themselves.",
-    stack: ["Python", "Streamlit", "RAG"],
-    live: "",
-    code: "",
-  },
-  {
-    name: "LicenseEase",
-    kind: "Android app",
-    text: "A production-grade Android portal for applying for and managing e-licenses.",
-    stack: ["Android", "Firebase"],
-    live: "",
-    code: "",
+    code: "https://github.com/shashwathi-guru307/daily-prep-pwa",
   },
   {
     name: "Expense Tracker",
     kind: "Mobile app",
-    text: "A Flutter app for tracking spending. I moved its storage from Hive to Firebase so data syncs across sessions.",
-    stack: ["Flutter", "Dart", "Firebase"],
+    text: "A Flutter app for tracking personal spending, with Firebase Firestore and Authentication so data syncs safely across sessions.",
+    stack: ["Flutter", "Firebase"],
     live: "",
-    code: "",
+    code: "https://github.com/shashwathi-guru307/Expense-Tracker",
+  },
+  {
+    name: "Student Management System",
+    kind: "Web application",
+    text: "A web system for managing student records, built as an academic project.",
+    stack: ["PHP", "SQL"],
+    live: "",
+    code: "https://github.com/shashwathi-guru307/Student-Management-System-",
+  },
+  {
+    name: "Infosys Financial RAG",
+    kind: "AI question answering",
+    text: "Ask questions about Infosys quarterly financial reports and get answers drawn from the reports themselves, using semantic embeddings and an LLM.",
+    stack: ["Streamlit", "ChromaDB", "RAG", "AI"],
+    live: "",
+    code: "https://github.com/shashwathi-guru307/infosys-financial-rag",
+  },
+  {
+    name: "Campus Skill Exchange",
+    kind: "Web platform",
+    text: "A platform for students to exchange skills with each other on campus.",
+    stack: ["TypeScript", "Web"],
+    live: "",
+    code: "https://github.com/shashwathi-guru307/campus-skill-exchange",
+  },
+  {
+    name: "Placement Prep AI Assistant",
+    kind: "AI assistant",
+    text: "An AI assistant that helps students prepare for placements.",
+    stack: ["JavaScript", "AI"],
+    live: "",
+    code: "https://github.com/shashwathi-guru307/placement-prep-ai-assistant",
   },
 ];
 
 export const skills = [
-  { group: "Languages", items: ["Python", "Java", "C", "JavaScript", "TypeScript", "Dart", "Kotlin", "PHP"] },
-  { group: "Web and apps", items: ["React", "Node.js", "HTML and CSS", "Flutter", "Jetpack Compose"] },
-  { group: "Data and cloud", items: ["MongoDB", "Firebase"] },
-  { group: "Focus areas", items: ["AI", "Cybersecurity", "Data structures and algorithms"] },
+  { group: "Languages", items: ["Java", "C", "PHP", "JavaScript"] },
+  { group: "Web & Mobile", items: ["HTML", "CSS", "jQuery", "React.js", "Flutter", "Responsive Design"] },
+  { group: "Databases & Tools", items: ["SQL", "MongoDB", "Firebase", "Git", "GitHub", "VS Code"] },
+  { group: "Focus areas", items: ["AI Technology", "Web Development", "Continuous Learning"] },
+];
+
+export const certifications = [
+  { name: "Oracle Cloud Infrastructure", text: "AI Foundations Associate" },
+  { name: "MongoDB Developer", text: "5x certified" },
+  { name: "Cisco Networking", text: "3x certified" },
+  { name: "Infosys Springboard", text: "2x certified" },
+  { name: "IBM Certification", text: "Certified" },
+  { name: "HCL Campus Ambassador", text: "Campus ambassador programme" },
 ];
 
 export const hackathons = [
-  { name: "IGNITRRON’26", text: "Project J.A.R.V.I.S., a 24-hour team hackathon at KPRIET." },
-  { name: "PayPal AI Hackathon", text: "Micro-Task Escrow Agent, an agent that holds payment until a small task is done." },
+  { name: "MSME Hackathon", text: "Project proposal submitted." },
+  { name: "Flutter-X Workshop", text: "Hands-on Flutter workshop." },
+  { name: "Elite-C Workshop", text: "C programming workshop." },
+  { name: "International Conference", text: "Conference participation." },
 ];
 
 export const contact = {
   email: "shashwathibalaguru@gmail.com",
-  phone: "8778603474",
+  phone: "",
   github: "https://github.com/shashwathi-guru307",
   linkedin: "https://www.linkedin.com/in/shashwathi-balaguru",
 };
