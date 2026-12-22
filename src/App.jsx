@@ -21,7 +21,7 @@ export default function App() {
 
       <header id="top" className="hero">
         <p className="badge">💜 Hello, I’m</p>
-        <h1><em>{profile.name}</em><br />{profile.title}</h1>
+        <h1><em>{profile.name}</em><span className="role">{profile.title}</span></h1>
         <p className="lede">{profile.lede}</p>
         <div className="stage">
           <div className="disc"><span aria-hidden="true">{profile.name[0]}</span></div>

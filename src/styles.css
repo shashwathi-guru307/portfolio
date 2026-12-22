@@ -30,7 +30,7 @@ section { padding: clamp(3rem, 8vw, 6rem) clamp(1.25rem, 6vw, 5rem); scroll-marg
 .navlinks a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 6px; }
 .hero { --d: clamp(250px, 42vw, 430px); padding: 7rem 1.25rem 0; text-align: center; background: radial-gradient(60% 50% at 50% 0%, rgba(139,92,246,0.28), transparent 70%), #000; }
 .badge { display: inline-block; border: 1.5px solid var(--purple); color: var(--lav); border-radius: 99px; padding: 0.1rem 1rem; font-size: 0.95rem; animation: rise 0.7s both; }
-.hero h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(2.4rem, 7vw, 5rem); line-height: 1.05; letter-spacing: 0.01em; margin: 1rem 0; animation: rise 0.8s 0.1s both; }
+.hero h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(3rem, 8vw, 5.6rem); line-height: 1.05; letter-spacing: 0.01em; margin: 1rem 0; animation: rise 0.8s 0.1s both; }
 .hero em { font-style: normal; color: transparent; -webkit-text-stroke: 1.5px var(--purple); text-shadow: 0 0 24px rgba(167,139,250,0.55); }
 .lede { max-width: 44ch; margin: 0 auto; font-size: 1.2rem; opacity: 0.88; animation: rise 0.8s 0.2s both; }
 .stage { position: relative; height: calc(var(--d) * 0.64); overflow: hidden; margin-top: 2rem; animation: rise 0.9s 0.3s both; }
@@ -92,3 +92,5 @@ section { padding: clamp(3rem, 8vw, 6rem) clamp(1.25rem, 6vw, 5rem); scroll-marg
   html { scroll-behavior: auto; }
   .badge, .hero h1, .lede, .stage, .detail, .track { animation: none; }
 }
+
+.hero .role { display: block; font-size: clamp(1.5rem, 3.6vw, 2.6rem); font-weight: 500; color: var(--lav-light); margin-top: 0.35rem; letter-spacing: 0.02em; }
