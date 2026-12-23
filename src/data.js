@@ -21,6 +21,14 @@ export const experience = [
 
 export const projects = [
   {
+    name: "ClientPilot AI",
+    kind: "Agentic AI platform",
+    text: "An agentic customer operations platform where AI agents classify complaints, retrieve company policies with RAG, investigate orders, recommend resolutions and request human approval for sensitive actions — with a full audit trail.",
+    stack: ["FastAPI", "React", "Gemini", "RAG"],
+    live: "",
+    code: "https://github.com/shashwathi-guru307/ClientPilot-AI",
+  },
+  {
     name: "Daily Prep PWA",
     kind: "Placement preparation app",
     text: "An installable PWA for TCS NQT and HCL preparation with an 84-day planner, daily scores, weekly progress charts, Google sign-in, private Firebase saving and offline use.",
