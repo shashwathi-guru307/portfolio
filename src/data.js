@@ -25,7 +25,7 @@ export const projects = [
     kind: "Agentic AI platform",
     text: "An agentic customer operations platform where AI agents classify complaints, retrieve company policies with RAG, investigate orders, recommend resolutions and request human approval for sensitive actions — with a full audit trail.",
     stack: ["FastAPI", "React", "Gemini", "RAG"],
-    live: "",
+    live: "https://clientpilot-ai-six.vercel.app",
     code: "https://github.com/shashwathi-guru307/ClientPilot-AI",
   },
   {
